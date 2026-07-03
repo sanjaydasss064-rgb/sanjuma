@@ -1,0 +1,6 @@
+{
+  "name": "User Information Management System",
+  "description": "A secure dashboard to submit, view, edit, and search personal information records backed by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
